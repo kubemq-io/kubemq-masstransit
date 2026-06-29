@@ -51,4 +51,8 @@ CodeCoverage/
 # NUnit
 *.VisualState.xml
 TestResult.xml
-nunit-*.xml
+nunit-*.xmlappsettings.*.json
+*.user
+secrets.json
+.env
+nuget.config
